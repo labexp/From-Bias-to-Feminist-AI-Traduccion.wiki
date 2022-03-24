@@ -48,3 +48,7 @@ El texto está escrito desde una perspectiva femenina, de modo que en ciertos mo
 La traducción se está haciendo en formato [Markdwon](https://es.wikipedia.org/wiki/Markdown), siguiendo el estilo que entiende GitHub. Puede consultar la guía ["Mastering Markdown"](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) (en inglés) para comprender este formato.
 
 Si debe crear nuevas imágenes o diagramas que ilustran algunos conceptos o ejemplos del código guárdelos en la capeta ```images```. Utilice como nombre de las imágenes el mismo que tienen en la versión original, en inglés, del libro.
+
+Para agregar notas al pie de página, agregar [^numero de la nota] en donde se requiera y al final del documento se repite de la misma manera [^numero de la nota]: y los apuntes.
+
+Para agregar notas a las imágenes, después de agregar la imagen, agregar este código ```|:--:|``` y seguidamente entre ```| |``` las notas de las imágenes.
